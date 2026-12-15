@@ -1,6 +1,7 @@
 {
-  "versionCode": 809,
-  "versionName": "8.09",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v8.09/dlplayer-v8.09.apk",
-  "releaseNotes": "- Mise à jour 8.09\n- Optimisations générales"
+  "versionCode": 810,
+  "versionName": "8.1",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v8.1/dlplayer-v8.1.apk",
+  "releaseNotes": "- Version 8.1\n- Nouveau panneau de mise à jour automatique intégré"
 }
+
