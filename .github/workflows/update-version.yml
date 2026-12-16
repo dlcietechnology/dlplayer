@@ -13,6 +13,8 @@ jobs:
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Générer et enregistrer version.json
         env:
@@ -58,4 +60,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@https://github.com"
           git add version.json
           git commit -m "chore: mise à jour automatique version.json (${{ github.event.release.tag_name }})" || exit 0
-          git push
+          git push origin main
