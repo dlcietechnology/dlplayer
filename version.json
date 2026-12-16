@@ -1,8 +1,6 @@
 {
-  "versionCode": 820,
-  "versionName": "8.2",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v8.2/dlplayer-v8.2.apk",
-  "releaseNotes": "- Passage en version 8.2\n- Test de la mise à jour automatique"
+  "versionCode": 910,
+  "versionName": "9.01",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v9.01/dlplayer-v9.01.apk",
+  "releaseNotes": "Mise à jour 9.01 : support adaptatif TV et Mobile"
 }
-
-
