@@ -1,6 +1,6 @@
 {
-  "versionCode": 920,
-  "versionName": "9.02",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v9.02/dlplayer-v9.02.apk",
-  "releaseNotes": "Mise à jour 9.02 -> changement de statut mise à jour automatique"
+  "versionCode": 910,
+  "versionName": "9.1",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v9.1/dlplayer-v9.1.apk",
+  "releaseNotes": "affichage bouton activation / desactivation"
 }
