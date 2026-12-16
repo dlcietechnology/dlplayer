@@ -1,6 +1,6 @@
 {
-  "versionCode": 960,
-  "versionName": "9.6",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v9.6/dlplayer-v9.6.apk",
-  "releaseNotes": "maj test replay 2"
+  "versionCode": 1010,
+  "versionName": "10.1",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.1/dlplayer-v10.1.apk",
+  "releaseNotes": "ajout admin logo + masquage replay"
 }
