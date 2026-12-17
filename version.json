@@ -1,6 +1,6 @@
 {
-  "versionCode": 1016,
-  "versionName": "10.1.6",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.1.6/dlplayer-v10.1.6.apk",
-  "releaseNotes": "moteur Adaptive Bitrate\r\n<img width=\"537\" height=\"177\" alt=\"Capture d&#39;écran 2026-12-17 190718\" src=\"https://github.com/user-attachments/assets/1cb2f523-6e55-4329-ac3c-873c62cf4aca\" />"
+  "versionCode": 1020,
+  "versionName": "10.2.0",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.2.0/dlplayer-v10.2.0.apk",
+  "releaseNotes": "serveur\r\n<img width=\"471\" height=\"202\" alt=\"Capture d&#39;écran 2026-12-17 222755\" src=\"https://github.com/user-attachments/assets/578892e8-06e1-444e-a34c-114da79c2342\" />"
 }
