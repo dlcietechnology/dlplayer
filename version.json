@@ -1,6 +1,6 @@
 {
-  "versionCode": 1037,
-  "versionName": "10.3.7",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.3.7/dlplayer-v10.3.7.apk",
-  "releaseNotes": "<img width=\"512\" height=\"207\" alt=\"Capture d&#39;écran 2026-12-18 122613\" src=\"https://github.com/user-attachments/assets/19673ff6-5a97-48d7-b5d5-9eaeef1f6d3b\" />"
+  "versionCode": 1111,
+  "versionName": "10.3.81",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.3.81/dlplayer-v10.3.81.apk",
+  "releaseNotes": "Nouvel affichage plus fluide: logo DAVIDL IPTV + barre de recherche globale à gauche, et à droite : Mise à jour / Logiciel, Affichage Accueil, Admin, Contenu Adulte +18, puis le nouveau rail de navigation latéral gauche\r\n\r\nGestion des bouquets Direct TV, Sports, Films et Séries\r\n\r\nSupport VLC par défaut, Série & Épisodes, Protection Parentale +18, Admin Replay\r\nAffichage Accueil avec les 3 interrupteurs Sport Now, Bandeau Scores en direct, et VLC par défaut (Films & Séries) ainsi que Compte & Sécurité\r\n\r\nMise à jour du Dashboard global.\r\n<img width=\"302\" height=\"80\" alt=\"version 10 3 81\" src=\"https://github.com/user-attachments/assets/a120f020-e441-457f-8010-f98e96995c43\" />"
 }
