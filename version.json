@@ -1,6 +1,6 @@
 {
-  "versionCode": 1035,
-  "versionName": "10.3.5",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.3.5/dlplayer-v10.3.5.apk",
-  "releaseNotes": "mise a jour de la version 10.1.3\r\n\r\n<img width=\"515\" height=\"202\" alt=\"Capture d&#39;écran 2026-12-18 003351\" src=\"https://github.com/user-attachments/assets/b59a2c86-955f-4d8d-951f-30db64b41c7a\" />"
+  "versionCode": 1036,
+  "versionName": "10.3.6",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.3.6/dlplayer-v10.3.6.apk",
+  "releaseNotes": "son AC3 / E-AC3 / DTS débloqué sur tes films MKV/MP4\r\nnouvel interrupteur « VLC par défaut (Films & Séries) » dans la fenêtre Affichage Accueil.\r\n<img width=\"512\" height=\"177\" alt=\"Capture d&#39;écran 2026-12-18 121352\" src=\"https://github.com/user-attachments/assets/c7e93d34-b6f8-4782-a5e4-7b6ee1bfa9a9\" />"
 }
