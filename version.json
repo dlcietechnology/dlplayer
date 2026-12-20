@@ -1,6 +1,6 @@
 {
-  "versionCode": 1113,
-  "versionName": "10.3.83",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.3.83/dlplayer-v10.3.83.apk",
-  "releaseNotes": "maj"
+  "versionCode": 1115,
+  "versionName": "10.3.85",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.3.85/dlplayer-v10.3.85.apk",
+  "releaseNotes": "Possibilité de passer sur lecteur video externe en cas de conflit d'image ou de son\r\n<img width=\"487\" height=\"178\" alt=\"image\" src=\"https://github.com/user-attachments/assets/96b68871-22c6-4f95-9dd8-519291b05457\" />"
 }
