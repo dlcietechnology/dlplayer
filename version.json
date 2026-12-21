@@ -1,6 +1,6 @@
 {
-  "versionCode": 1043,
-  "versionName": "10.4.03",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.4.03/dlplayer-v10.4.03.apk",
-  "releaseNotes": "mise a jour fonction telecommande"
+  "versionCode": 1044,
+  "versionName": "10.4.04",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.4.04/dlplayer-v10.4.04.apk",
+  "releaseNotes": "mise a jour fonction EPG, Arret du direct et Enregistrement."
 }
