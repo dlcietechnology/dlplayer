@@ -1,6 +1,6 @@
 {
-  "versionCode": 1050,
-  "versionName": "10.5.0",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.5.0/dlplayer-v10.5.0.apk",
-  "releaseNotes": "Écran de démarrage animé, nouvelle bannière d'en-tête épurée et meilleur espacement des boutons du lecteur vidéo.\r\nSuivi automatique des versions installées et optimisations de stabilité.\r\n\r\n\r\n<img width=\"540\" height=\"192\" alt=\"Capture d&#39;écran 2026-12-24 000805\" src=\"https://github.com/user-attachments/assets/d6921876-f6e1-42f2-97a5-b59775e2108f\" />"
+  "versionCode": 1051,
+  "versionName": "10.5.01",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.5.01/dlplayer-v10.5.01.apk",
+  "releaseNotes": "changement des chaines zapping + ou -"
 }
