@@ -1,6 +1,6 @@
 {
-  "versionCode": 1058,
-  "versionName": "10.5.08",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.5.08/dlplayer-v10.5.08.apk",
-  "releaseNotes": "ajout fonction touche + ou - telecommande"
+  "versionCode": 1143,
+  "versionName": "10.5.093",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.5.093/dlplayer-v10.5.093.apk",
+  "releaseNotes": "mise a jour de la base de donnée gloable"
 }
