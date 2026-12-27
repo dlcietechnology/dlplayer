@@ -1,6 +1,6 @@
 {
-  "versionCode": 1149,
-  "versionName": "10.5.099",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.5.099/dlplayer-v10.5.099.apk",
-  "releaseNotes": "maj de la 10.5.098"
+  "versionCode": 1060,
+  "versionName": "10.5.10",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.5.10/dlplayer-v10.5.10.apk",
+  "releaseNotes": "ajout fonction parametrage + profil"
 }
