@@ -1,6 +1,6 @@
 {
-  "versionCode": 1143,
-  "versionName": "10.5.093",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.5.093/dlplayer-v10.5.093.apk",
-  "releaseNotes": "mise a jour de la base de donnée gloable"
+  "versionCode": 1144,
+  "versionName": "10.5.094",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.5.094/dlplayer-v10.5.094.apk",
+  "releaseNotes": "v10.5.094 :\r\n- Audio français automatique (bascule piste 2 sur Ciné+ sans tag de langue).\r\n- Lecture fluide sans saccade (décodeur matériel prioritaire, tampon rapide 1 s).\r\n- Zapping direct (CH+/- et Haut/Bas), navigation et survol au contour jaune.\r\n- Speedtest classique dans Compte & Sécurité, test complet + serveur IPTV dans ADMIN."
 }
