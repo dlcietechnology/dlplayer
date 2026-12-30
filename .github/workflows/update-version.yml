@@ -42,7 +42,7 @@ jobs:
           tag = (os.environ.get("INPUT_TAG") or os.environ.get("EVENT_TAG") or "").strip()
           body = (os.environ.get("EVENT_BODY") or "").strip()
 
-          api_root = "https://github.com"
+          api_root = "https://" + "api." + "github.com"
           endpoint = (
               f"{api_root}/repos/{repo}/releases/tags/{tag}"
               if tag
