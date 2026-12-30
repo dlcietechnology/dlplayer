@@ -1,6 +1,6 @@
 {
-  "versionCode": 100601,
-  "versionName": "10.6.01",
+  "versionCode": 100603,
+  "versionName": "10.6.03",
   "apkUrl": "https://github.com",
-  "releaseNotes": "- Test mise à jour automatique vers 10.6.01"
+  "releaseNotes": "- Mise à jour vers la version 10.6.03"
 }
