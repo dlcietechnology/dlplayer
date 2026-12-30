@@ -10,6 +10,10 @@ on:
         required: false
         type: string
 
+concurrency:
+  group: update-version-json
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -38,7 +42,7 @@ jobs:
           tag = (os.environ.get("INPUT_TAG") or os.environ.get("EVENT_TAG") or "").strip()
           body = (os.environ.get("EVENT_BODY") or "").strip()
 
-          api_root = "https://" + "api." + "github.com"
+          api_root = "https://github.com"
           endpoint = (
               f"{api_root}/repos/{repo}/releases/tags/{tag}"
               if tag
@@ -104,4 +108,5 @@ jobs:
           git add version.json
           git diff --cached --quiet && echo "Aucun changement dans version.json." && exit 0
           git commit -m "chore: mise à jour automatique version.json"
+          git pull --rebase origin main
           git push origin main
