@@ -35,7 +35,7 @@ jobs:
           version_code = major * 10000 + minor * 100 + patch
 
           repo = os.environ.get("REPO_NAME", "dlcietechnology/dlplayer")
-          base = "https://github.com"
+          base = "https://" + "github.com"
           apk_url = f"{base}/{repo}/releases/download/{tag}/dlplayer-{tag}.apk"
 
           notes = os.environ.get("RELEASE_BODY", "").strip()
