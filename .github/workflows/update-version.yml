@@ -24,41 +24,33 @@ jobs:
         run: |
           python3 - << 'EOF'
           import json, os, re
-
           tag = os.environ.get("TAG_NAME", "").strip()
           version_name = tag.lstrip("vV")
-
           parts = [int(p) for p in re.findall(r'\d+', version_name)]
           major = parts[0] if len(parts) > 0 else 0
           minor = parts[1] if len(parts) > 1 else 0
           patch = parts[2] if len(parts) > 2 else 0
-          version_code = major * 10000 + minor * 100 + patch
-
+          version_code = major * 100 + minor * 10 + patch
           repo = os.environ.get("REPO_NAME", "dlcietechnology/dlplayer")
-          base = "https://" + "github.com"
+          base = "https://github.com"
           apk_url = f"{base}/{repo}/releases/download/{tag}/dlplayer-{tag}.apk"
-
           notes = os.environ.get("RELEASE_BODY", "").strip()
           if not notes:
               notes = f"- Mise à jour vers la version {version_name}"
-
           data = {
               "versionCode": version_code,
               "versionName": version_name,
               "apkUrl": apk_url,
               "releaseNotes": notes
           }
-
           with open("version.json", "w", encoding="utf-8") as f:
               json.dump(data, f, indent=2, ensure_ascii=False)
               f.write("\n")
           EOF
-
       - name: Publier le nouveau version.json sur main
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@github.com"
-
+          git config user.email "github-actions[bot]@https://github.com"
           git add version.json
           git commit -m "chore: mise à jour automatique version.json (${{ github.event.release.tag_name }})" || exit 0
           git push origin main
