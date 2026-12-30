@@ -3,6 +3,12 @@ name: Mise à jour automatique de version.json
 on:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: "Tag de release (laisser vide = dernière release publiée)"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -16,41 +22,86 @@ jobs:
         with:
           ref: main
 
-      - name: Générer et enregistrer version.json
+      - name: Générer et valider version.json
         env:
-          TAG_NAME: ${{ github.event.release.tag_name }}
-          RELEASE_BODY: ${{ github.event.release.body }}
+          GH_TOKEN: ${{ github.token }}
+          INPUT_TAG: ${{ inputs.tag_name }}
+          EVENT_TAG: ${{ github.event.release.tag_name }}
+          EVENT_BODY: ${{ github.event.release.body }}
           REPO_NAME: ${{ github.repository }}
         run: |
           python3 - << 'EOF'
-          import json, os, re
-          tag = os.environ.get("TAG_NAME", "").strip()
+          import json, os, re, urllib.request
+
+          repo = os.environ.get("REPO_NAME", "dlcietechnology/dlplayer").strip()
+          token = os.environ.get("GH_TOKEN", "").strip()
+          tag = (os.environ.get("INPUT_TAG") or os.environ.get("EVENT_TAG") or "").strip()
+          body = (os.environ.get("EVENT_BODY") or "").strip()
+
+          api_root = "https://" + "api." + "github.com"
+          endpoint = (
+              f"{api_root}/repos/{repo}/releases/tags/{tag}"
+              if tag
+              else f"{api_root}/repos/{repo}/releases/latest"
+          )
+
+          req = urllib.request.Request(
+              endpoint,
+              headers={
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": f"Bearer {token}",
+                  "User-Agent": "dlplayer-update-json"
+              },
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              release = json.loads(resp.read().decode("utf-8"))
+
+          tag = (release.get("tag_name") or tag).strip()
+          if not tag:
+              raise SystemExit("Aucun tag de release trouvé.")
+
           version_name = tag.lstrip("vV")
-          parts = [int(p) for p in re.findall(r'\d+', version_name)]
+          parts = [int(p) for p in re.findall(r"\d+", version_name)]
           major = parts[0] if len(parts) > 0 else 0
           minor = parts[1] if len(parts) > 1 else 0
           patch = parts[2] if len(parts) > 2 else 0
-          version_code = major * 100 + minor * 10 + patch
-          repo = os.environ.get("REPO_NAME", "dlcietechnology/dlplayer")
-          base = "https://github.com"
-          apk_url = f"{base}/{repo}/releases/download/{tag}/dlplayer-{tag}.apk"
-          notes = os.environ.get("RELEASE_BODY", "").strip()
+          version_code = major * 10000 + minor * 100 + patch
+
+          apk_url = ""
+          for asset in release.get("assets") or []:
+              name = asset.get("name") or ""
+              dl = asset.get("browser_download_url") or ""
+              if name.lower().endswith(".apk") and dl:
+                  apk_url = dl
+                  if "release" in name.lower():
+                      break
+
+          if not apk_url:
+              raise SystemExit(f"Aucun fichier .apk trouvé dans les assets de {tag}.")
+
+          notes = (release.get("body") or body).strip()
           if not notes:
               notes = f"- Mise à jour vers la version {version_name}"
+
           data = {
               "versionCode": version_code,
               "versionName": version_name,
               "apkUrl": apk_url,
-              "releaseNotes": notes
+              "releaseNotes": notes,
           }
+
           with open("version.json", "w", encoding="utf-8") as f:
               json.dump(data, f, indent=2, ensure_ascii=False)
               f.write("\n")
+
+          print("version.json validé :", json.dumps(data, ensure_ascii=False))
           EOF
+
       - name: Publier le nouveau version.json sur main
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.email "github-actions[bot]@github.com"
           git add version.json
-          git commit -m "chore: mise à jour automatique version.json (${{ github.event.release.tag_name }})" || exit 0
+          git diff --cached --quiet && echo "Aucun changement dans version.json." && exit 0
+          git commit -m "chore: mise à jour automatique version.json"
           git push origin main
