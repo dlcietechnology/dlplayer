@@ -1,6 +1,6 @@
 {
-  "versionCode": 100607,
-  "versionName": "10.6.07",
-  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.6.07/dlplayer-v10.6.07.apk",
-  "releaseNotes": "mise a jour affichage acceuil + parametres"
+  "versionCode": 100608,
+  "versionName": "10.6.08",
+  "apkUrl": "https://github.com/dlcietechnology/dlplayer/releases/download/v10.6.08/dlplayer-v10.6.08.apk",
+  "releaseNotes": "- Ajout ligue1+ et canal+ en raccourcis direct sur page d accueil.\r\n- Onglet \"perte de mot de passe\" ajouté\r\n- Zapping amélioré"
 }
